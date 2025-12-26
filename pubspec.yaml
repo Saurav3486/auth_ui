@@ -1,0 +1,35 @@
+name: auth_ui_demo
+description: A Flutter demo app for sign in / sign up UI (rounded inputs, responsive, light/dark).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^1.1.6
+  shared_preferences: ^2.1.0
+
+  # Optional: uncomment to integrate actual Google Sign-In
+  # google_sign_in: ^6.1.0
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # If you later add fonts or assets, register them here.
+  assets:
+    - assets/images/google_logo.png
+  #
+  # fonts:
+  #   - family: YourCustomFont
+  #     fonts:
+  #       - asset: assets/fonts/YourCustomFont-Regular.ttf
